@@ -58,7 +58,7 @@ Extracted **actionable insights** and crafted **business recommendations** based
 
 #### 🔹 **Dashboard 1: Executive Summary (Strategic View)**
 
-![Executive Summary Dashboard](./Dashboards/Executive%20Summary%20Dashboard.png)
+![Executive Summary Dashboard](./Dashboard/Executive%20Summary%20Dashboard.png)
 
 **Purpose:**  
 Gives executives a high-level overview of business performance and trends.
