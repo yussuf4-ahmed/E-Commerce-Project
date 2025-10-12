@@ -54,20 +54,12 @@ Extracted **actionable insights** and crafted **business recommendations** based
 
 ---
 
-## Dashboards & Insights
-
 #### 🔹 **Dashboard 1: Executive Summary (Strategic View)**
 
 ![Executive Summary Dashboard](./Dashboard/Executive%20Summary%20Dashboard.png)
 
 **Purpose:**  
 Gives executives a high-level overview of business performance and trends.
-
-**Key Features:**
-- KPIs: Revenue, Profit, Sales Volume  
-- Trend Analysis: Sales & Profit over time  
-- Profitability Overview: Revenue vs. Profit margin  
-- Category Insights: Top-performing product categories  
 
 **Insights:**
 - Seasonal sales patterns observed (peaks in certain months)  
@@ -77,16 +69,11 @@ Gives executives a high-level overview of business performance and trends.
 ---
 
 ### 🔹 **Dashboard 2: Customer Dashboard (Operational View)**
+
+![Customer Dashboard](./Dashboard/Customer%20Dashboard.png)
+
 **Purpose:**  
 For marketing teams to analyze **customer growth, loyalty, and revenue contribution**.
-
-**Key Features:**
-- KPIs:  
-  - Total Customers: 8,314  
-  - Average Sales per Customer: $2.4K  
-- Trends: Monthly profit trends  
-- Top Customers: Ranked by total sales  
-- Customer Distribution: By year (2021–2024)
 
 **Insights:**
 - Customer base peaked in **2023** (2,586 customers)  
@@ -97,16 +84,11 @@ For marketing teams to analyze **customer growth, loyalty, and revenue contribut
 ---
 
 ### 🔹 **Dashboard 3: Product Dashboard (Analytical View)**
+
+![Product Dashboard](./Dashboard/Product%20Dashboard.png)
+
 **Purpose:**  
 For product managers to track **sales, profit, and category performance**.
-
-**Key Features:**
-- KPIs:  
-  - Total Products: 1,829  
-  - Total Orders: 1,121  
-- Profit by Category: Technology ($122K), Office Supplies ($108K), Furniture ($18K)  
-- Top Products: Phones ($279K) and Chairs ($277K) dominate sales  
-- Category Trends: Monthly category-wise performance  
 
 **Insights:**
 - Technology & Office Supplies lead in profitability  
@@ -115,7 +97,7 @@ For product managers to track **sales, profit, and category performance**.
 
 ---
 
-## Conclusion
+### Conclusion
 The **E-Commerce Performance Dashboards** deliver a powerful, data-driven view of business health.  
 They help stakeholders:
 
@@ -128,7 +110,7 @@ This project demonstrates how **Python, SQL, and Tableau** can work together to 
 
 ---
 
-## Future Improvements
+### Future Improvements
 - Integrate live data using APIs for real-time dashboard updates  
 - Add predictive analytics for forecasting sales and churn  
 - Automate weekly insights summary using Python scripts  
