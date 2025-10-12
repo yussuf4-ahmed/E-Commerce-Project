@@ -3,10 +3,10 @@
 ### Project Overview
 This project analyzes and visualizes **E-Commerce sales, profit, customer behavior, and product performance** using a structured data-driven approach.  
 The main objective is to transform raw transactional data into **insightful dashboards** that help executives, marketers, and product managers make informed decisions.
-
-### Key Goal
+#### Key Goal
 Build an integrated dashboard system that provides both **macro-level** (company-wide) and **micro-level** (customer & product) insights.
 
+---
 ### Dashboard Structure
 The project consists of **three interconnected Tableau dashboards**:
 
@@ -35,20 +35,17 @@ Together, these dashboards deliver a **360° view** of business performance and 
 
 #### 1. Data Preparation
 Generated and cleaned a **synthetic dataset (9,000+ records)** using Python and SQL to ensure accuracy and consistency.  
-
 #### 2. Exploratory Data Analysis (EDA)
 Performed EDA with SQL to uncover:
 - Sales and profit trends  
 - Customer distribution and segmentation  
 - Product performance and profitability  
-
 #### 3. Dashboard Design
 Built **interactive Tableau dashboards** visualizing:
 - Sales & profit over time  
 - Product category trends  
 - Customer behavior & segmentation  
 - Geographic sales distribution  
-
 #### 4. Insights & Recommendations
 Extracted **actionable insights** and crafted **business recommendations** based on visualization outcomes.
 
@@ -80,7 +77,6 @@ For marketing teams to analyze **customer growth, loyalty, and revenue contribut
 - Top 2 customers generated **$44K+** combined  
 - Profit spikes in **March** and **December** (seasonal demand)  
 - Strong revenue concentration among top-tier customers  
-
 ---
 
 ### 🔹 **Dashboard 3: Product Dashboard (Analytical View)**
@@ -89,7 +85,6 @@ For marketing teams to analyze **customer growth, loyalty, and revenue contribut
 
 **Purpose:**  
 For product managers to track **sales, profit, and category performance**.
-
 **Insights:**
 - Technology & Office Supplies lead in profitability  
 - Furniture underperforms — especially tables (negative profit)  
