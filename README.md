@@ -7,8 +7,6 @@ The main objective is to transform raw transactional data into **insightful dash
 ### Key Goal
 Build an integrated dashboard system that provides both **macro-level** (company-wide) and **micro-level** (customer & product) insights.
 
----
-
 ## Dashboard Structure
 The project consists of **three interconnected Tableau dashboards**:
 
@@ -19,8 +17,6 @@ The project consists of **three interconnected Tableau dashboards**:
 | **Customer Insights Dashboard** | Customer behavior insights | Marketing Teams |
 
 Together, these dashboards deliver a **360° view** of business performance and growth opportunities.
-
----
 
 ## Dataset
 - **Source:** Synthetic E-Commerce dataset generated using Python  
@@ -35,27 +31,25 @@ Together, these dashboards deliver a **360° view** of business performance and 
 - **Tableau:** Dashboard design & interactive visualizations  
 - **Business Analysis:** Identifying KPIs and insights for strategic decision-making  
 
----
-
 ## Process Followed
 
-### Data Preparation
+### 1. Data Preparation
 Generated and cleaned a **synthetic dataset (9,000+ records)** using Python and SQL to ensure accuracy and consistency.  
 
-### Exploratory Data Analysis (EDA)
+### 2. Exploratory Data Analysis (EDA)
 Performed EDA with SQL to uncover:
 - Sales and profit trends  
 - Customer distribution and segmentation  
 - Product performance and profitability  
 
-### Dashboard Design
+### 3. Dashboard Design
 Built **interactive Tableau dashboards** visualizing:
 - Sales & profit over time  
 - Product category trends  
 - Customer behavior & segmentation  
 - Geographic sales distribution  
 
-### Insights & Recommendations
+### 4. Insights & Recommendations
 Extracted **actionable insights** and crafted **business recommendations** based on visualization outcomes.
 
 ---
@@ -63,6 +57,7 @@ Extracted **actionable insights** and crafted **business recommendations** based
 ## Dashboards & Insights
 
 ### 🔹 **Dashboard 1: Executive Summary (Strategic View)**
+
 **Purpose:**  
 Gives executives a high-level overview of business performance and trends.
 
