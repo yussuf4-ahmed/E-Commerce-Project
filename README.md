@@ -1,13 +1,13 @@
 # E-Commerce Performance Dashboard
 
-## Project Overview
+### Project Overview
 This project analyzes and visualizes **E-Commerce sales, profit, customer behavior, and product performance** using a structured data-driven approach.  
 The main objective is to transform raw transactional data into **insightful dashboards** that help executives, marketers, and product managers make informed decisions.
 
 ### Key Goal
 Build an integrated dashboard system that provides both **macro-level** (company-wide) and **micro-level** (customer & product) insights.
 
-## Dashboard Structure
+### Dashboard Structure
 The project consists of **three interconnected Tableau dashboards**:
 
 | Dashboard | Focus Area | Target User |
@@ -18,46 +18,46 @@ The project consists of **three interconnected Tableau dashboards**:
 
 Together, these dashboards deliver a **360° view** of business performance and growth opportunities.
 
-## Dataset
+### Dataset
 - **Source:** Synthetic E-Commerce dataset generated using Python  
 - **Size:** 9,000+ records covering sales transactions (2021–2024)  
 - **Content:** Sales, profit, customer, product, and regional data  
 
 ---
 
-## Tools & Technologies Used
+### Tools & Technologies Used
 - **Python:** Dataset generation & preprocessing  
 - **SQL:** Data cleaning, transformation, and analysis  
 - **Tableau:** Dashboard design & interactive visualizations  
 - **Business Analysis:** Identifying KPIs and insights for strategic decision-making  
 
-## Process Followed
+### Process Followed
 
-### 1. Data Preparation
+#### 1. Data Preparation
 Generated and cleaned a **synthetic dataset (9,000+ records)** using Python and SQL to ensure accuracy and consistency.  
 
-### 2. Exploratory Data Analysis (EDA)
+#### 2. Exploratory Data Analysis (EDA)
 Performed EDA with SQL to uncover:
 - Sales and profit trends  
 - Customer distribution and segmentation  
 - Product performance and profitability  
 
-### 3. Dashboard Design
+#### 3. Dashboard Design
 Built **interactive Tableau dashboards** visualizing:
 - Sales & profit over time  
 - Product category trends  
 - Customer behavior & segmentation  
 - Geographic sales distribution  
 
-### 4. Insights & Recommendations
+#### 4. Insights & Recommendations
 Extracted **actionable insights** and crafted **business recommendations** based on visualization outcomes.
 
 ---
 
 ## Dashboards & Insights
 
-### 🔹 **Dashboard 1: Executive Summary (Strategic View)**
-
+#### 🔹 **Dashboard 1: Executive Summary (Strategic View)**
+![Executive Summary Dashboard](./Dashboards/Executive%20Summary%20Dashboard.png)
 **Purpose:**  
 Gives executives a high-level overview of business performance and trends.
 
