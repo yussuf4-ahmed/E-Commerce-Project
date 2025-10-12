@@ -81,7 +81,8 @@ For marketing teams to analyze **customer growth, loyalty, and revenue contribut
 
 ### 🔹 **Dashboard 3: Product Dashboard (Analytical View)**
 
-![Product Dashboard](./Dashboard/Product%20Dashboard.png)
+![Product Dashboard](https://github.com/username/repo-name/blob/main/Dashboard/Product%20Dashboard.png?raw=true)
+
 
 **Purpose:**  
 For product managers to track **sales, profit, and category performance**.
